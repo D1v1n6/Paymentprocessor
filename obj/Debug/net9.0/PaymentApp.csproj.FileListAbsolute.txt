@@ -1,0 +1,14 @@
+c:\Users\pjayd\PaymentApp\bin\Debug\net9.0\PaymentApp.exe
+c:\Users\pjayd\PaymentApp\bin\Debug\net9.0\PaymentApp.deps.json
+c:\Users\pjayd\PaymentApp\bin\Debug\net9.0\PaymentApp.runtimeconfig.json
+c:\Users\pjayd\PaymentApp\bin\Debug\net9.0\PaymentApp.dll
+c:\Users\pjayd\PaymentApp\bin\Debug\net9.0\PaymentApp.pdb
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.AssemblyInfoInputs.cache
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.AssemblyInfo.cs
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.csproj.CoreCompileInputs.cache
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.dll
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\refint\PaymentApp.dll
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.pdb
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\PaymentApp.genruntimeconfig.cache
+c:\Users\pjayd\PaymentApp\obj\Debug\net9.0\ref\PaymentApp.dll
